@@ -517,7 +517,7 @@ __d(function(g,r,i,a,m,_e,d){"use strict";Object.defineProperty(_e,'__esModule',
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m1.f32ea0e04de7160a00a0619ed1470864.jpg",width:730,height:376,toString(){return this.uri}}},455,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m2.7c1a8e6692ca4c11e66f27b41fef1e6c.jpg",width:730,height:376,toString(){return this.uri}}},456,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m3.da9e11559cc90479f97fa7ac15ecf8ab.jpg",width:730,height:376,toString(){return this.uri}}},457,[]);
-__d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m4.83efd7b011e0a1b8172caac4dd7d4066.jpg",width:730,height:376,toString(){return this.uri}}},458,[]);
+__d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m4.38fd7cc31199dd94134e4bfb0449700f.jpg",width:730,height:376,toString(){return this.uri}}},458,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m5.1dca5c7750b5c8ed2d8dd09b9335f03c.jpg",width:730,height:376,toString(){return this.uri}}},459,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m6.550c0473159530898de1898b78c84eae.jpg",width:730,height:376,toString(){return this.uri}}},460,[]);
 __d(function(g,r,i,a,m,e,d){"use strict";m.exports={uri:"/plug-university-web/assets/assets/modules/m7.87547790509405d22e618544e804aba5.jpg",width:730,height:376,toString(){return this.uri}}},461,[]);
